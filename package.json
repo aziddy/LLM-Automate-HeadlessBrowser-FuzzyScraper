@@ -1,0 +1,41 @@
+{
+    "name": "llm-automate-headless-browser-fuzzy-scraper",
+    "version": "1.0.0",
+    "description": "Browser automation toolkit using Node.js, Playwright, Stagehand, and OpenAI for Google searches and LinkedIn data collection",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node src/index.js",
+        "google-search": "node src/scripts/google-search.js",
+        "linkedin-scraper": "node src/scripts/linkedin-scraper.js",
+        "stagehand-demo": "node src/scripts/stagehand-demo.js",
+        "llm-manager": "node src/scripts/llm-manager.js",
+        "setup": "npx playwright install",
+        "dev": "node --watch src/index.js"
+    },
+    "keywords": [
+        "automation",
+        "browser",
+        "playwright",
+        "stagehand",
+        "openai",
+        "scraping",
+        "google",
+        "linkedin"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@browserbasehq/stagehand": "^2.4.0",
+        "playwright": "^1.40.0",
+        "openai": "^4.20.0",
+        "dotenv": "^16.3.1",
+        "cheerio": "^1.0.0-rc.12",
+        "axios": "^1.6.0",
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.12"
+    },
+    "devDependencies": {
+        "@types/node": "^20.8.0"
+    }
+}
